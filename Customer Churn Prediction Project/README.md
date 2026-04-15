@@ -1,9 +1,8 @@
-# ⚡ ChurnGuard AI: Enterprise Customer Churn Prediction
+# Customer Churn Prediction
 
-![Project Banner](images/project_banner.png)
 
 ## 📋 Overview
-**ChurnGuard AI** is a production-grade machine learning system designed to identify customers at risk of churning. By leveraging the IBM Telco Churn Dataset, the system provides actionable insights into customer behavior and predictive risk scores via a sleek, interactive Streamlit dashboard.
+**Customer Churn Prediction** is a production-grade machine learning system designed to identify customers at risk of churning. By leveraging the IBM Telco Churn Dataset, the system provides actionable insights into customer behavior and predictive risk scores via a sleek, interactive Streamlit dashboard.
 
 The project features a full end-to-end ML pipeline, from automated data cleaning and feature engineering to model comparison (Logistic Regression, Random Forest, and XGBoost) and enterprise-level visualizations.
 
@@ -55,15 +54,23 @@ streamlit run app.py
 
 ### Churn Distribution
 Understanding the class balance in our dataset:
-![Churn Distribution](images/churn_distribution.png)
+<img width="1182" height="736" alt="churn_distribution" src="https://github.com/user-attachments/assets/9db382f6-fcb9-4136-80b9-da2178fcedc1" />
+
+### Churn_VS_Contract
+Month-to-month customers churn more; long-term contracts churn less.:
+<img width="1482" height="733" alt="churn_vs_contract" src="https://github.com/user-attachments/assets/f84fd6fa-1de2-4509-ae7f-41f94e85fa9d" />
 
 ### Model Comparison (ROC-AUC)
 Comparison of Logistic Regression, Random Forest, and XGBoost:
-![ROC Curves](images/roc_curves.png)
+<img width="1332" height="883" alt="roc_curves" src="https://github.com/user-attachments/assets/f88171b7-16dc-4bd7-8b2b-306eae985fe5" />
 
 ### Feature Importance
 Identifying the primary drivers of customer churn (XGBoost):
-![Feature Importance](images/feature_importance_xgboost.png)
+<img width="1484" height="1033" alt="feature_importance_xgboost" src="https://github.com/user-attachments/assets/e66aa610-c284-4e97-abb0-efa98d4a7b4a" />
+
+### Feature Importance
+Identifying the primary drivers of customer churn (Random Forest):
+<img width="1484" height="1033" alt="feature_importance_random_forest" src="https://github.com/user-attachments/assets/9f1f4aee-afd9-411a-b2f9-fd78c2672c9c" />
 
 ---
 
@@ -78,8 +85,36 @@ Identifying the primary drivers of customer churn (XGBoost):
 
 ---
 
-## 🛡️ License
-Distributed under the MIT License. See `LICENSE` for more information.
+## 🚀 Streamlit App Demo
+
+This project includes an interactive Streamlit application that allows users to predict customer churn in real time.
+
+### 🔹 Features
+- Upload customer dataset or enter data manually  
+- Instant churn prediction (Yes / No)  
+- Probability score for each prediction  
+- Clean and user-friendly interface  
+
+<img width="1897" height="905" alt="app demo" src="https://github.com/user-attachments/assets/c6edfe4b-fb1c-49da-9f10-363c0b1ebbaa" />
+
+                                            ----------------------------------------------
+<img width="1886" height="901" alt="app demo (2)" src="https://github.com/user-attachments/assets/42319884-6ed9-4dcd-af35-37eb95fddfb7" />
+
+                                            ----------------------------------------------
+<img width="1893" height="905" alt="app demo (3)" src="https://github.com/user-attachments/assets/52778d59-b3b8-4d9b-a988-2560a54db030" />
 
 ---
-<p align="center">Built with ⚡ and Data Science by Antigravity</p>
+
+## 📬 Contact Me
+
+Feel free to reach out for collaboration or opportunities:
+
+- 📧 Email: youssefgendia4@gmail.com 
+- 📱 Phone: +20 1027793976 
+- 💼 LinkedIn: www.linkedin.com/in/
+youssef-gendia-562994349
+ 
+
+Let’s connect and build something impactful 🚀
+
+
